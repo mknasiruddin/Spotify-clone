@@ -1,0 +1,205 @@
+body{
+    font-family: "Montserrat";
+    margin: 0;
+    background-color: black;
+    color: white;
+    overflow: hidden;
+}
+.main{
+    display: flex;
+    height: 100vh;
+}
+.sidebar{
+    background-color: black;
+    width: 340px;
+    border-radius: 1rem;
+}
+.main-content{
+    background-color: #121212;
+    flex: 1;
+    border-radius: 1rem;
+    overflow: auto;
+}
+.music-player{
+    background-color: black;
+    position: fixed;
+    bottom: 0;
+    width: 100vh;
+    height: 72px;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+.nav{
+    background-color: #121212;
+    border-radius: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100px;
+    padding: 0.5rem 0.75rem;
+    margin: 0.4rem;
+}
+.nav-options{
+    line-height: 2.5rem;
+    opacity: 0.6;
+}
+.nav-options:hover{
+    opacity: 1;
+}
+.nav-options i{
+    font-size: 1.40rem;
+    padding-left: 1.5rem;
+    padding-top: 1rem;
+}
+.nav-options a{
+    font-size: 1.2rem;
+    padding-left: 1rem;
+}
+.library{
+    background-color: #121212;
+    border-radius: 1rem;
+    height: 100%;
+    margin: 0.4rem;
+}
+.options{
+    display: flex;
+    /* justify-content: space-between; */
+    opacity: 0.6;
+}
+.options img{
+    height: 1.4rem;
+    width: 1.4rem;
+}
+.lib-options{
+    padding-top: 1.5rem;
+    font-size: 1.2rem;
+}
+.lib-options img{
+    padding-left: 2.5rem;
+}
+.lib-options a{
+    padding-left: 1rem;
+}
+.icons{
+    font-size: 1.25rem;
+    padding-top: 1.75rem;
+    padding-left: 2.5rem;
+    opacity: 0.6;
+}
+.options:hover{
+    opacity: 1;
+}
+.ra{
+    padding-left: 0.7rem;
+}
+.box{
+    height: 8rem;
+    background-color: #232323;
+    border-radius: 0.75rem;
+    margin: 0.75rem;
+    padding: 1rem 1.25rem;
+    margin-top: 2rem;
+}
+.box-p1{
+    font-size: 1rem;
+    font-weight: 600;
+    margin-top: 0.5rem;
+}
+.box-p2{
+    font-size: 0.8rem;
+    opacity: 0.9;
+    margin-top: 0.8rem;
+}
+.badge{
+    background-color: white;
+    border: none;
+    border-radius: 100px;
+    padding: 0.25rem 1rem;
+    font-weight: 700;
+    margin-top: 1rem;
+    height: 2.2rem;
+    width: 9rem;
+}
+.box2{
+    margin-top: 1rem;
+    height: 9.5rem;
+}
+.sticky-nav{
+    position: sticky;
+    top: 0;
+    background-color: #121212;
+    border-radius: 0.75rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.7rem;
+    /* z-index: 10; */
+}
+.right img{
+    background-color: #232323;
+    border-radius: 100%;
+    padding: 0.6rem;
+    align-items: center;
+    height: 1.2rem;
+    margin-top: 0.7rem;
+    margin-left: 0.5rem;
+}
+.left button{
+    margin-top: 0.5rem;
+}
+.b1{
+    margin-right: 1rem;
+    /* width: 10rem; */
+}
+.b2{
+    margin-right: 1rem;
+    color: white;
+    background-color: #363636;
+}
+.b3 i{
+    margin-right: 1rem;
+    /* background-color: #363636; */
+}
+@media(max-width:1000px) {
+    .b1{
+        display: none;
+    }
+    .for{
+        display: none;
+    }
+}
+.c1{
+    display: flex;
+    /* justify-content: space-evenly; */
+}
+.one{
+    background-color: #232323;
+    height: 22rem;
+    width: 14rem;
+    padding: 0.5rem;
+    border-radius: 1rem;
+    margin: 1rem;
+}
+.one img{
+    height: 13rem;
+    width: 14rem;
+    border-radius: 1rem;
+}
+.rp{
+    font-weight: 700;
+}
+h2{
+    margin-left: 2rem;
+}
+.one p{
+    line-height: 1.6rem;
+}
+.one:hover{
+    background-color: #333333;
+}
+hr{
+    opacity: 0.5;
+    width: 80%;
+}
